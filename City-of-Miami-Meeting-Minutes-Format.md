@@ -3,7 +3,7 @@
 * MV - MAYORAL VETOES
      * END OF MAYORAL VETOES
 * CA - CONSENT AGENDA
-     * (1) Results box for all below resolutions
+     * (1) Results box for all below resolutions [Not always]
      * Resolutions with enactment number
      * END OF CONSENT AGENDA
 * PH - PUBLIC HEARING
